@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>João Pedro — JOTADEV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- MESH GRADIENT VIVO -->
+<div id="mesh">
+  <div class="mesh-orb o1"></div>
+  <div class="mesh-orb o2"></div>
+  <div class="mesh-orb o3"></div>
+  <div class="mesh-orb o4"></div>
+</div>
+
+<!-- PRELOADER -->
+<div id="loader">
+  <div class="ld-inner">
+    <div class="ld-dot-grid" id="dotGrid"></div>
+    <p class="ld-name">JOTADEV</p>
+    <div class="ld-bar"><div class="ld-fill"></div></div>
+  </div>
+</div>
+
+<!-- CURSOR -->
+<div id="cur-outer"></div>
+<div id="cur-inner"></div>
+
+<!-- CONTROLES -->
+<div id="ctrls">
+  <button id="themeBtn" aria-label="Tema">
+    <span class="t-sun">○</span>
+    <span class="t-moon">●</span>
+  </button>
+  <div class="lang-group">
+    <button class="lb active" data-l="pt">PT</button>
+    <button class="lb" data-l="en">EN</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="n-logo">JP<span>.</span></a>
+  <button id="burger"><span></span><span></span></button>
+  <ul id="nmenu">
+    <li><a href="#sobre" data-i="n1">Sobre</a></li>
+    <li><a href="#skills" data-i="n2">Skills</a></li>
+    <li><a href="#projetos" data-i="n3">Projetos</a></li>
+    <li><a href="#jornada" data-i="n4">Jornada</a></li>
+    <li><a href="#contato" class="n-cta" data-i="n5">Contato</a></li>
+  </ul>
+</nav>
+
+<!-- ─────────── HERO ─────────── -->
+<section id="hero">
+  <canvas id="dotCanvas"></canvas>
+
+  <div class="hero-inner">
+    <div class="h-eyebrow" data-r>
+      <span class="h-status"></span>
+      <span data-i="h_status">Disponível para estágio</span>
+    </div>
+
+    <h1 class="h-title" data-r>
+      <span class="h-line">João</span>
+      <span class="h-line h-accent">Pedro</span>
+    </h1>
+
+    <div class="h-role" data-r>
+      <span class="h-slash">/</span>
+      <span id="typer"></span><span class="h-cur">|</span>
+    </div>
+
+    <p class="h-sub" data-r data-i="h_sub">
+      Estudante de Ciência da Computação — IMT × Alura
+    </p>
+
+    <div class="h-btns" data-r>
+      <a href="#projetos" class="btn-solid" data-i="h_b1">Projetos</a>
+      <a href="https://github.com/jotapedrodev" target="_blank" class="btn-outline">GitHub ↗</a>
+    </div>
+
+    <!-- Métricas flutuantes -->
+    <div class="h-metrics" data-r>
+      <div class="hm-item">
+        <span class="hm-val">6+</span>
+        <span class="hm-lbl" data-i="hm1">Projetos</span>
+      </div>
+      <div class="hm-sep"></div>
+      <div class="hm-item">
+        <span class="hm-val">2024</span>
+        <span class="hm-lbl" data-i="hm2">Início</span>
+      </div>
+      <div class="hm-sep"></div>
+      <div class="hm-item">
+        <span class="hm-val">IMT</span>
+        <span class="hm-lbl" data-i="hm3">Faculdade</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dot sphere decorativa (ref Soan) -->
+  <div class="h-sphere" data-r>
+    <canvas id="sphereCanvas"></canvas>
+  </div>
+
+  <div class="scroll-cue">
+    <div class="sc-line"></div>
+  </div>
+</section>
+
+<!-- ─────────── SOBRE ─────────── -->
+<section id="sobre" class="s">
+  <div class="wrap">
+    <div class="s-label" data-r><span>01</span><span data-i="s1_lbl">Sobre</span></div>
+
+    <div class="sobre-layout">
+      <div class="sl-left" data-r>
+        <h2 class="s-title" data-i="s1_title">Construindo<br>o caminho.</h2>
+        <p class="s-body" data-i="s1_p1">
+          Estudante de <strong>Ciência da Computação</strong> no Instituto Mauá de Tecnologia
+          e aluno da Alura desde 2024. Cada projeto é uma peça de um sistema maior.
+        </p>
+        <p class="s-body" data-i="s1_p2">
+          Foco em backend, banco de dados e engenharia de software — com olho nos detalhes
+          que fazem a diferença.
+        </p>
+      </div>
+
+      <div class="sl-right">
+        <div class="info-card" data-r>
+          <div class="ic-dot"></div>
+          <span class="ic-lbl" data-i="ic1l">Formação</span>
+          <p class="ic-val">Instituto Mauá de Tecnologia</p>
+          <span class="ic-sub">Ciência da Computação · 2026→</span>
+        </div>
+        <div class="info-card" data-r>
+          <div class="ic-dot"></div>
+          <span class="ic-lbl" data-i="ic2l">Treinamento</span>
+          <p class="ic-val">Alura</p>
+          <span class="ic-sub">Trilhas práticas · 2024→</span>
+        </div>
+        <div class="info-card" data-r>
+          <div class="ic-dot green"></div>
+          <span class="ic-lbl" data-i="ic3l">Status</span>
+          <p class="ic-val" data-i="ic3v">Aberto a oportunidades</p>
+          <span class="ic-sub">Backend · Estágio</span>
+        </div>
+        <div class="info-card" data-r>
+          <div class="ic-dot"></div>
+          <span class="ic-lbl" data-i="ic4l">Foco</span>
+          <p class="ic-val">Java · Python · MySQL</p>
+          <span class="ic-sub">+ UML · Git · Node</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── SKILLS ─────────── -->
+<section id="skills" class="s s-alt">
+  <div class="wrap">
+    <div class="s-label" data-r><span>02</span><span data-i="s2_lbl">Skills</span></div>
+    <h2 class="s-title" data-r data-i="s2_title">Stack técnica.</h2>
+
+    <div class="sk-grid">
+
+      <div class="sk-card" data-r>
+        <div class="skc-head">
+          <span class="skc-num">01</span>
+          <h3 data-i="sk1">Linguagens</h3>
+        </div>
+        <div class="skc-bars">
+          <div class="bar-item">
+            <div class="bi-top"><span>Java</span><span>65%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="65"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bi-top"><span>Python</span><span>72%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="72"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bi-top"><span>JavaScript</span><span>60%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="60"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bi-top"><span>HTML / CSS</span><span>80%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="80"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-card" data-r>
+        <div class="skc-head">
+          <span class="skc-num">02</span>
+          <h3 data-i="sk2">Banco de Dados</h3>
+        </div>
+        <div class="skc-bars">
+          <div class="bar-item">
+            <div class="bi-top"><span>MySQL Workbench</span><span>70%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="70"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bi-top"><span>Modelagem ER</span><span>68%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="68"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-card" data-r>
+        <div class="skc-head">
+          <span class="skc-num">03</span>
+          <h3 data-i="sk3">Engenharia</h3>
+        </div>
+        <div class="skc-bars">
+          <div class="bar-item">
+            <div class="bi-top"><span>UML</span><span>75%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="75"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bi-top"><span>Casos de Uso</span><span>73%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="73"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bi-top"><span>Diagrama de Classes</span><span>70%</span></div>
+            <div class="bi-track"><div class="bi-fill" data-w="70"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-card sk-tags-card" data-r>
+        <div class="skc-head">
+          <span class="skc-num">04</span>
+          <h3 data-i="sk4">Ferramentas</h3>
+        </div>
+        <div class="tag-cloud">
+          <span>Git</span><span>GitHub</span><span>VS Code</span>
+          <span>Postman</span><span>Node.js</span><span>Linux</span>
+          <span>REST APIs</span><span>POO</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── PROJETOS ─────────── -->
+<section id="projetos" class="s">
+  <div class="wrap">
+    <div class="s-label" data-r><span>03</span><span data-i="s3_lbl">Projetos</span></div>
+    <h2 class="s-title" data-r data-i="s3_title">Trabalho real.</h2>
+
+    <div class="proj-list">
+
+      <a href="https://github.com/jotapedrodev/jogo-do-numero-secreto" target="_blank" class="proj-row" data-r>
+        <div class="pr-left">
+          <span class="pr-num">01</span>
+          <div>
+            <h3 data-i="p1">Jogo do Número Secreto</h3>
+            <p data-i="p1d">Lógica condicional e DOM manipulation em JavaScript puro.</p>
+          </div>
+        </div>
+        <div class="pr-right">
+          <div class="pr-tags"><span>JS</span><span>HTML</span><span>CSS</span></div>
+          <span class="pr-arrow">↗</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/jotapedrodev/calculadora" target="_blank" class="proj-row" data-r>
+        <div class="pr-left">
+          <span class="pr-num">02</span>
+          <div>
+            <h3 data-i="p2">Calculadora</h3>
+            <p data-i="p2d">Interface responsiva com deploy ativo e operações completas.</p>
+          </div>
+        </div>
+        <div class="pr-right">
+          <div class="pr-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <span class="pr-arrow">↗</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/jotapedrodev/relogio-digital" target="_blank" class="proj-row" data-r>
+        <div class="pr-left">
+          <span class="pr-num">03</span>
+          <div>
+            <h3 data-i="p3">Relógio Digital</h3>
+            <p data-i="p3d">Date API com atualização em tempo real e animações CSS.</p>
+          </div>
+        </div>
+        <div class="pr-right">
+          <div class="pr-tags"><span>CSS</span><span>JS</span></div>
+          <span class="pr-arrow">↗</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/jotapedrodev/mario-jump-joguin" target="_blank" class="proj-row proj-featured" data-r>
+        <div class="pr-left">
+          <span class="pr-num">04</span>
+          <div>
+            <h3 data-i="p4">Mario Jump <em>★</em></h3>
+            <p data-i="p4d">Mini game de plataforma — física de pulo e detecção de colisão.</p>
+          </div>
+        </div>
+        <div class="pr-right">
+          <div class="pr-tags"><span>CSS</span><span>JS</span><span>Game</span></div>
+          <span class="pr-arrow">↗</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/jotapedrodev/pagina-login-anime-site" target="_blank" class="proj-row" data-r>
+        <div class="pr-left">
+          <span class="pr-num">05</span>
+          <div>
+            <h3 data-i="p5">Login Anime Site</h3>
+            <p data-i="p5d">Design temático com CSS avançado e transições cinematográficas.</p>
+          </div>
+        </div>
+        <div class="pr-right">
+          <div class="pr-tags"><span>CSS</span><span>HTML</span></div>
+          <span class="pr-arrow">↗</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/jotapedrodev/carrinho-de-compras" target="_blank" class="proj-row" data-r>
+        <div class="pr-left">
+          <span class="pr-num">06</span>
+          <div>
+            <h3 data-i="p6">Carrinho de Compras</h3>
+            <p data-i="p6d">Estado dinâmico — adição, remoção e atualização de itens.</p>
+          </div>
+        </div>
+        <div class="pr-right">
+          <div class="pr-tags"><span>CSS</span><span>JS</span><span>DOM</span></div>
+          <span class="pr-arrow">↗</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── JORNADA ─────────── -->
+<section id="jornada" class="s s-alt">
+  <div class="wrap">
+    <div class="s-label" data-r><span>04</span><span data-i="s4_lbl">Jornada</span></div>
+    <h2 class="s-title" data-r data-i="s4_title">De onde vim.</h2>
+
+    <div class="tl">
+      <div class="tl-item" data-r>
+        <div class="tl-left">
+          <span class="tl-yr">2024</span>
+        </div>
+        <div class="tl-dot-wrap">
+          <div class="tl-dot"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <h3 data-i="t1h">Alura — Início</h3>
+          <p data-i="t1p">Python, JavaScript, HTML. Primeiras linhas, primeiros projetos no GitHub.</p>
+          <div class="tl-tags"><span>Python</span><span>JS</span><span>Git</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-r>
+        <div class="tl-left"><span class="tl-yr">2024</span></div>
+        <div class="tl-dot-wrap">
+          <div class="tl-dot"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <h3 data-i="t2h">Primeiros Projetos</h3>
+          <p data-i="t2p">Mario Jump, Calculadora, Relógio. GitHub como diário de bordo.</p>
+          <div class="tl-tags"><span>HTML/CSS</span><span>Deploy</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-r>
+        <div class="tl-left"><span class="tl-yr">2025</span></div>
+        <div class="tl-dot-wrap">
+          <div class="tl-dot tl-dot-accent"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <h3 data-i="t3h">Java & Banco de Dados</h3>
+          <p data-i="t3p">POO, MySQL Workbench, UML. A stack ganha profundidade.</p>
+          <div class="tl-tags"><span>Java</span><span>MySQL</span><span>UML</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-r>
+        <div class="tl-left"><span class="tl-yr">2026</span></div>
+        <div class="tl-dot-wrap">
+          <div class="tl-dot tl-dot-white"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="tl-content">
+          <h3 data-i="t4h">Instituto Mauá de Tecnologia</h3>
+          <p data-i="t4p">Graduação em Ciência da Computação. Formação acadêmica formal.</p>
+          <div class="tl-tags"><span>IMT</span><span>CS</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item tl-future" data-r>
+        <div class="tl-left"><span class="tl-yr tl-yr-accent" data-i="t5yr">→ Próximo</span></div>
+        <div class="tl-dot-wrap">
+          <div class="tl-dot tl-dot-pulse"></div>
+        </div>
+        <div class="tl-content">
+          <h3 data-i="t5h">Spring Boot · REST APIs · Estágio</h3>
+          <p data-i="t5p">Próxima missão: backend de produção e primeiro trabalho.</p>
+          <div class="tl-tags"><span>Spring</span><span>REST</span><span>Estágio</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── CONTATO ─────────── -->
+<section id="contato" class="s">
+  <div class="wrap">
+    <div class="s-label" data-r><span>05</span><span data-i="s5_lbl">Contato</span></div>
+
+    <div class="ct-layout">
+      <div class="ct-left" data-r>
+        <h2 class="ct-title" data-i="ct_title">Vamos<br>conversar.</h2>
+        <p data-i="ct_sub">Estágio, projetos e conexões em tecnologia.</p>
+
+        <div class="ct-links">
+          <a href="https://github.com/jotapedrodev" target="_blank" class="ctl-item" data-r>
+            <span class="ctl-icon">◈</span>
+            <div>
+              <strong>GitHub</strong>
+              <span>jotapedrodev</span>
+            </div>
+            <span class="ctl-arr">↗</span>
+          </a>
+          <a href="https://www.linkedin.com/in/joao-pedro-dib-garcia-silva-635945406/" target="_blank" class="ctl-item" data-r>
+            <span class="ctl-icon">◉</span>
+            <div>
+              <strong>LinkedIn</strong>
+              <span>joao-pedro-dib</span>
+            </div>
+            <span class="ctl-arr">↗</span>
+          </a>
+          <a href="https://www.instagram.com/eujotadib/" target="_blank" class="ctl-item" data-r>
+            <span class="ctl-icon">◎</span>
+            <div>
+              <strong>Instagram</strong>
+              <span>@eujotadib</span>
+            </div>
+            <span class="ctl-arr">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <form id="ctForm" class="ct-form" data-r novalidate>
+        <div class="fg">
+          <input type="text" id="fn" name="nome" placeholder=" " required/>
+          <label for="fn" data-i="fl1">Nome</label>
+          <div class="fl"></div>
+        </div>
+        <div class="fg">
+          <input type="email" id="fe" name="email" placeholder=" " required/>
+          <label for="fe" data-i="fl2">E-mail</label>
+          <div class="fl"></div>
+        </div>
+        <div class="fg">
+          <textarea id="fm" name="msg" rows="5" placeholder=" " required></textarea>
+          <label for="fm" data-i="fl3">Mensagem</label>
+          <div class="fl"></div>
+        </div>
+        <button type="submit" class="btn-solid" data-i="fsend">Enviar</button>
+        <div id="fmsg" class="fmsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="wrap ft-inner">
+    <span class="ft-logo">JP<span>.</span></span>
+    <p class="ft-phrase" data-i="ft_phrase">"Transformando lógica em soluções inteligentes."</p>
+    <p class="ft-copy">© 2025 João Pedro Dib García Silva</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
